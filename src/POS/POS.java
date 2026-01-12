@@ -2,16 +2,14 @@ import components.*;
 import java.util.Scanner;
 public class POS 
 {
-
-
   public static void main(String[] args) 
   {
-    int backgroundWidth = 120;
-    int backgroundHeight = 30;
-    int state = 0;
-    int nextState = 0;   
+    int backgroundWidth = 120;//Set up display dimensions for the terminal interface
+    int backgroundHeight = 30;//Set up display dimensions for the terminal interface
+    int state = 0;  // Current state/interface
+    int nextState = 0; // Next state to transition to   
     FrameCache fc = new FrameCache(backgroundWidth, backgroundHeight);
-    int[] frameState = {fc.indexStart, fc.indexOrder, 0, fc.indexFood, fc.indexBeverage, fc.indexAddons};
+    int[] frameState = {fc.indexStart, fc.indexOrder, 0, fc.indexFood, fc.indexBeverage, fc.indexAddons};// FrameCache loads and manages all interface screens/frames
     int[] parentState = {
       0, // 0 Start has no parent
       0, // 1 Order -> Start
